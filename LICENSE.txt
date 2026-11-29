@@ -1,0 +1,10 @@
+TraceCore — Proprietary Software License
+Version 1.0 | 29 November 2026
+Copyright © 2026 brwh1te. All rights reserved.
+
+1. Personal use. Individuals may install and use officially distributed copies free of charge solely for personal, non-commercial purposes and make a backup copy.
+2. Organizational and commercial use. Any use by or on behalf of companies, sole proprietors, public institutions or other organizations, including internal use, evaluation, testing and production, requires prior written permission from the rights holder. Professional or commercial use by individuals also requires permission. Terms, scope, duration and any fees are agreed individually. Public availability does not constitute permission for such use.
+3. Restrictions. Except where applicable law provides otherwise, modification, redistribution, sublicensing, sale, reverse engineering and removal of copyright notices are prohibited without prior written permission. No rights to source code or trademarks are granted. Third-party components remain subject to their own licenses.
+4. Warranty. The software is provided AS IS, without warranties to the extent permitted by law. Diagnostic results may be incomplete or incorrect. Mandatory consumer rights and liability that cannot lawfully be excluded remain unaffected.
+5. Reserved rights. All rights not expressly granted are reserved. Future versions may have different terms; these do not automatically revoke rights already granted for earlier versions.
+6. Permissions. See LICENSING.md for the request procedure. A request alone is not authorization.
