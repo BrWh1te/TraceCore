@@ -1,10 +1,109 @@
-TraceCore — Proprietary Software License
-Version 1.0 | 29 November 2026
-Copyright © 2026 brwh1te. All rights reserved.
+TRACECORE PROPRIETARY SOFTWARE LICENSE
 
-1. Personal use. Individuals may install and use officially distributed copies free of charge solely for personal, non-commercial purposes and make a backup copy.
-2. Organizational and commercial use. Any use by or on behalf of companies, sole proprietors, public institutions or other organizations, including internal use, evaluation, testing and production, requires prior written permission from the rights holder. Professional or commercial use by individuals also requires permission. Terms, scope, duration and any fees are agreed individually. Public availability does not constitute permission for such use.
-3. Restrictions. Except where applicable law provides otherwise, modification, redistribution, sublicensing, sale, reverse engineering and removal of copyright notices are prohibited without prior written permission. No rights to source code or trademarks are granted. Third-party components remain subject to their own licenses.
-4. Warranty. The software is provided AS IS, without warranties to the extent permitted by law. Diagnostic results may be incomplete or incorrect. Mandatory consumer rights and liability that cannot lawfully be excluded remain unaffected.
-5. Reserved rights. All rights not expressly granted are reserved. Future versions may have different terms; these do not automatically revoke rights already granted for earlier versions.
-6. Permissions. See LICENSING.md for the request procedure. A request alone is not authorization.
+Version 1.0 | 29 November 2026
+Copyright © 2026 brwh1te.
+All rights reserved.
+
+1. GENERAL PROVISIONS
+
+This License Agreement governs the terms and conditions under which the right to use TraceCore — Incident Intelligence (the "Software") is granted.
+
+The Rights Holder is the person holding the exclusive rights to the Software and distributing it under the designation brwh1te (the "Rights Holder").
+
+Installation or commencement of use of the Software, after being given an opportunity to review this Agreement, constitutes acceptance of its terms.
+
+If the User does not agree to these terms, use of the Software is not permitted.
+
+2. GRANT OF LICENSE
+
+The Rights Holder grants individuals a royalty-free, non-exclusive, non-transferable license to install, reproduce to the extent necessary for installation and execution, and operate officially distributed copies of the Software solely for personal, non-commercial purposes.
+
+The license is valid worldwide for the duration of the exclusive rights in the relevant version of the Software, unless terminated earlier in accordance with applicable law.
+
+The grant of this license does not constitute an assignment of exclusive rights in the Software.
+
+3. CORPORATE AND COMMERCIAL USE
+
+Any use of the Software by legal entities, sole proprietors, governmental or municipal institutions, other organizations, or individuals acting in an employment, business, or other professional capacity requires a separate written agreement with the Rights Holder.
+
+This requirement applies, without limitation, to internal corporate use, testing, pilot deployment, production operations, and the provision of services to third parties.
+
+Licensing conditions, duration, scope of granted rights, number of workstations, applicable fees, or royalty-free authorization shall be determined by agreement between the parties.
+
+Public availability of the Software does not constitute authorization for corporate or commercial use.
+
+4. RESTRICTIONS
+
+Except where expressly permitted by applicable law or authorized in writing by the Rights Holder, the following activities are prohibited:
+
+- Redistribution of original or modified copies of the Software;
+- Sale, rental, or sublicensing;
+- Modification, adaptation, or creation of derivative software products;
+- Reverse engineering, decompilation, or disassembly;
+- Removal, alteration, or concealment of authorship, copyright, or licensing notices;
+- Circumvention of technical protection measures or licensing mechanisms, where implemented;
+- False claims of authorship of the Software or its protected components.
+
+These restrictions do not affect any rights that cannot be restricted by agreement under applicable law.
+
+5. INTELLECTUAL PROPERTY
+
+The Software is proprietary, closed-source software.
+
+All exclusive rights held by the Rights Holder in the protected elements of the Software, including its program code, user interface, graphical materials, documentation, and knowledge base, remain reserved to the Rights Holder.
+
+This Agreement does not grant any independent right to use the TraceCore name, logo, or other project identifiers to promote third-party products or services.
+
+Third-party components remain subject to their respective licenses.
+
+Rights to view and reproduce publicly available materials through GitHub platform functionality are also governed by the applicable GitHub Terms of Service.
+
+6. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT EXPRESS OR IMPLIED WARRANTIES, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+The Rights Holder does not warrant uninterrupted operation, freedom from errors, compatibility with all hardware and software configurations, or the completeness and accuracy of analytical results.
+
+Diagnostic findings and recommendations are provided for informational purposes and must be independently verified by the User.
+
+Pre-release versions designated as Alpha or Beta may contain errors and functional limitations.
+
+7. LIMITATION OF LIABILITY
+
+To the extent permitted by applicable law, the Rights Holder shall not be liable for losses arising from the use of, or inability to use, the Software, including loss of data, loss of profits, and disruption of information systems.
+
+Nothing in this Agreement excludes liability for intentional breach of obligations or any other liability that cannot lawfully be excluded or limited.
+
+8. DURATION AND TERMINATION
+
+The Rights Holder may require cessation of use of the Software in the event of a violation of this Agreement, in accordance with applicable law.
+
+Upon lawful termination of the license, the User must cease using the Software and delete its copies, except where otherwise permitted by law.
+
+The Rights Holder reserves the right to establish separate licensing terms for subsequent versions of the Software.
+
+Changes to the licensing terms of future versions do not, by themselves, terminate rights previously granted.
+
+9. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the Russian Federation, subject to mandatory provisions of applicable law.
+
+If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall remain unaffected.
+
+10. LICENSING AND CONTACT INFORMATION
+
+Requests for corporate or commercial use, redistribution, or other permissions must be submitted to the Rights Holder through the official TraceCore project contact channels.
+
+The request procedure is described in the LICENSING.md file of the official repository:
+
+https://github.com/BrWh1te/TraceCore
+
+Submission of a request does not, by itself, constitute authorization to use the Software.
+
+All rights not expressly granted under this Agreement are reserved by the Rights Holder.
+
+---
+
+TraceCore — Incident Intelligence
+Copyright © 2026 brwh1te.
+All rights reserved.
