@@ -7,6 +7,17 @@
 
 **Analyze. Diagnose. Resolve.**
 
+ <p align="center">
+  <a href="https://github.com/BrWh1te/TraceCore/releases/download/v0.18.0-alpha/TraceCore_v0.18_Alpha_Setup.exe">
+    <img src="https://img.shields.io/badge/DOWNLOAD_FOR_WINDOWS-v0.18_Alpha-238636?style=for-the-badge&logo=windows&logoColor=white" alt="Download TraceCore">
+  </a>
+</p>
+
+<p align="center">
+  Windows x64 · 69 MB · Free for personal use
+</p>
+
+
 ![Version](https://img.shields.io/badge/version-0.18--alpha-79DFC2?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-333333?style=flat-square)
 ![License](https://img.shields.io/badge/license-Proprietary-333333?style=flat-square)
