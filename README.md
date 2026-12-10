@@ -6,7 +6,7 @@
 
 **Анализируй. Диагностируй. Решай.**
 
-[![Скачать TraceCore](https://img.shields.io/badge/СКАЧАТЬ_TRACECORE-v0.21.10_Alpha-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/TraceCore/releases/download/v0.21.10-alpha/TraceCore-win-x64.zip)
+[![Скачать TraceCore](https://img.shields.io/badge/СКАЧАТЬ_TRACECORE-v0.21.10_Alpha-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/TraceCore/releases/download/v0.21.10/TraceCore-win-x64.zip)
 
 Windows 10 / 11 · x64 · Бесплатно для личного некоммерческого использования
 
