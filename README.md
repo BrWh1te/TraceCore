@@ -22,6 +22,8 @@ Windows 10 / 11 · x64 · Бесплатно для личного некомм�
 
 **Локальная обработка. Локальная база знаний. Локальный ИИ.**
 
+<img src="screenshots/dashboard.png" width="100%" alt="Главная страница TraceCore">
+
 </div>
 
 ## О программе
@@ -53,6 +55,30 @@ TraceCore — рабочий инструмент специалистов те�
 ## База знаний
 
 Приложения · VPN · Базы данных · Docker · Сети · Linux · Kubernetes · Windows · HTTP / API.
+
+## Интерфейс программы
+
+### Светлая тема
+
+![Главная страница в светлой теме](screenshots/dashboard-light.png)
+
+### Анализ логов
+
+![Результат анализа логов](screenshots/log-analysis.png)
+
+### База знаний
+
+![Категории базы знаний](screenshots/knowledge-base.png)
+
+![Правила и решения](screenshots/knowledge-base-rule.png)
+
+### Диагностика Windows
+
+![Диагностика Windows](screenshots/windows-diagnostics.png)
+
+### Локальный ИИ-ассистент
+
+![Диалог с ИИ-ассистентом](screenshots/ai-assistant.png)
 
 ## Технологии
 
