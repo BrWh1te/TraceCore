@@ -1,134 +1,96 @@
-
 <div align="center">
 
 # TraceCore
 
 ### Incident Intelligence
 
-**Analyze. Diagnose. Resolve.**
+**Анализируй. Диагностируй. Решай.**
 
- <p align="center">
-  <a href="https://github.com/BrWh1te/TraceCore/releases/download/v0.19.0-alpha/TraceCore_v0.19_Alpha_Setup.exe">
-    <img src="https://img.shields.io/badge/DOWNLOAD_FOR_WINDOWS-v0.19_Alpha-238636?style=for-the-badge&logo=windows&logoColor=white" alt="Download TraceCore">
-  </a>
-</p>
+[![Скачать TraceCore](https://img.shields.io/badge/СКАЧАТЬ_TRACECORE-Windows_x64-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/TraceCore/releases)
 
-<p align="center">
-  Windows x64 · 69 MB · Free for personal use
-</p>
+Windows 10 / 11 · x64 · Бесплатно для личного некоммерческого использования
 
+![Версия](https://img.shields.io/badge/версия-0.21.10_Alpha-79DFC2?style=flat-square)
+![Платформа](https://img.shields.io/badge/платформа-Windows_x64-333333?style=flat-square)
+![Архитектура](https://img.shields.io/badge/архитектура-локальная-79DFC2?style=flat-square)
 
-![Version](https://img.shields.io/badge/version-0.19--alpha-79DFC2?style=flat-square)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-333333?style=flat-square)
-![License](https://img.shields.io/badge/license-Proprietary-333333?style=flat-square)
-![Architecture](https://img.shields.io/badge/architecture-Offline--first-79DFC2?style=flat-square)
-
-[Русская версия](README.ru.md) · [Installation](INSTALL.md) · [Releases](../../releases) · [Licensing](LICENSING.md)
+[Релизы](../../releases) · [Лицензирование](LICENSING.md) · [Конфиденциальность](PRIVACY.md)
 
 ---
 
-An offline-first desktop application for log analysis, incident investigation, system monitoring and Windows diagnostics.
+Локальное приложение для анализа журналов, расследования инцидентов, мониторинга системы и диагностики Windows.
 
-**Local processing. Local knowledge. No cloud AI required.**
-
-<img src="screenshots/dashboard.png" width="100%" alt="TraceCore Dashboard">
+**Локальная обработка. Локальная база знаний. Локальный ИИ.**
 
 </div>
 
-## About TraceCore
+## О программе
 
-TraceCore — Incident Intelligence is a Windows desktop application designed to assist technical support engineers, system administrators, IT specialists and individual users with incident investigation and troubleshooting.
+TraceCore — рабочий инструмент специалистов технической поддержки, системных администраторов и инженеров сопровождения информационных систем.
 
-TraceCore combines rule-based log analysis, a local knowledge base and system diagnostics within a single workspace.
+Приложение объединяет анализ текстовых журналов, диагностические правила, историю расследований и экспериментальный ИИ-ассистент в едином интерфейсе.
 
-## Key Features
+## Возможности
 
-| Module | Description |
+| Модуль | Описание |
 |---|---|
-| Log Analysis | Detection of errors, warnings and exceptions in text logs. |
-| Incident Investigation | Event grouping, chronology and possible root causes. |
-| Knowledge Base | Local diagnostic rules and confirmed solutions. |
-| System Monitoring | CPU, RAM, disk and GPU monitoring. |
-| Windows Diagnostics | Investigation of Windows system events. |
-| Incident History | Local storage of previous investigations. |
-| Offline Architecture | Core functionality without cloud services. |
+| Анализ логов | Поиск ошибок и предупреждений, фильтрация событий, определение возможных причин и рекомендаций. |
+| Расследование инцидентов | Корреляция событий и формирование диагностического заключения. |
+| База знаний | 180 правил в 9 категориях, поиск, добавление и редактирование записей. |
+| ИИ-ассистент | Локальная модель Qwen2.5-Coder 7B, технические вопросы и дополнительный анализ журналов. |
+| История | Сохранение результатов анализа и диалогов, экспорт чатов. |
+| Мониторинг | Показатели CPU, RAM, дисков и GPU, компактный монитор. |
+| Диагностика Windows | Проверка системного журнала по запросу пользователя. |
+| Обновления | Ручная проверка и загрузка обновлений из GitHub с сохранением пользовательских данных при штатном обновлении. |
+| Интерфейс | Русский язык, светлая и тёмная темы. |
 
-## Screenshots
+## Локальный ИИ
 
-### Log Analysis
+ИИ является дополнительным компонентом и не требуется для обычного анализа журналов. Предусмотрена установка модели из интерфейса приложения при наличии опубликованного AI-пакета. После установки обработка запросов выполняется локально, без облачных AI API.
 
-Identify errors, investigate related events and record confirmed solutions.
+Текущая конфигурация ИИ ориентирована на совместимые видеокарты NVIDIA с CUDA. Ответы модели могут содержать ошибки и требуют проверки.
 
-<img src="screenshots/log-analysis.png" width="100%" alt="Log Analysis">
+## База знаний
 
-### Knowledge Base
+Приложения · VPN · Базы данных · Docker · Сети · Linux · Kubernetes · Windows · HTTP / API.
 
-Manage diagnostic rules and build a local collection of troubleshooting knowledge.
+## Технологии
 
-<img src="screenshots/knowledge-base.png" width="100%" alt="Knowledge Base">
+C# · .NET 8 · WPF · WebView2 · JSON · llama.cpp · Windows x64.
 
-### System Monitoring
+## Загрузка и установка
 
-Monitor system resources within a unified workspace.
+Доступные сборки и инструкции к ним размещаются в разделе [Релизы](../../releases). Версия 0.21.10 Alpha подготовлена к публикации; до её выхода в разделе могут оставаться предыдущие версии.
 
-<img src="screenshots/monitoring.png" width="100%" alt="System Monitoring">
+## Конфиденциальность и безопасность
 
-### Windows Diagnostics
+Основные диагностические функции работают локально. Интернет необходим для загрузки компонентов и проверки обновлений по запросу пользователя.
 
-Inspect and group Windows system events.
+## Документация
 
-<img src="screenshots/windows-diagnostics.png" width="100%" alt="Windows Diagnostics">
-
-## Technology
-
-- C#
-- .NET 8
-- WPF
-- Local JSON storage
-- Rule-based diagnostic engine
-- Windows x64
-
-## Privacy
-
-TraceCore is designed around local data processing.
-
-Core diagnostic functionality does not require cloud AI services. Internet access is required for manual online update checks.
-
-Read the [Privacy Policy](PRIVACY.md) for additional information.
-
-## Installation
-
-Published versions will be available in the [Releases](../../releases) section.
-
-See the [Installation Guide](INSTALL.md) for system requirements and installation instructions.
-
-## Documentation
-
-| Document | Description |
+| Документ | Назначение |
 |---|---|
-| [Installation](INSTALL.md) | Installation and system requirements |
-| [Changelog](CHANGELOG.md) | Version history |
-| [Roadmap](ROADMAP.md) | Planned development |
-| [Privacy](PRIVACY.md) | Data processing and privacy |
-| [Security](SECURITY.md) | Security and vulnerability reporting |
-| [Licensing](LICENSING.md) | Corporate and commercial licensing |
-| [License](LICENSE.txt) | Software license agreement |
+| [Установка](INSTALL.md) | Инструкция |
+| [История изменений](CHANGELOG.md) | История версий |
+| [План развития](ROADMAP.md) | Направления развития |
+| [Конфиденциальность](PRIVACY.md) | Обработка данных |
+| [Безопасность](SECURITY.md) | Политика безопасности |
+| [Лицензирование](LICENSING.md) | Условия использования |
+| [Лицензия](LICENSE.ru.txt) | Лицензионное соглашение |
+| [Ограничение ответственности](DISCLAIMER.md) | Ограничения Alpha-версии |
+| [Сторонние компоненты](THIRD-PARTY-NOTICES.md) | Лицензии зависимостей |
 
-## Development Status
+## Статус разработки
 
-TraceCore is currently in active alpha development.
+TraceCore находится на стадии Alpha. Диагностические рекомендации необходимо проверять. Известное ограничение: показания загрузки CPU могут отличаться от диспетчера задач Windows.
 
-Diagnostic recommendations may be incomplete or incorrect and should be independently verified. Not all log formats are supported.
+Репозиторий предназначен для документации и распространения программы. Исходный код закрыт.
 
-This repository is intended for documentation and official software distribution. TraceCore is proprietary software, not an open-source project.
+## Лицензия
 
-## License
+Личное некоммерческое использование бесплатно. Корпоративное, профессиональное и коммерческое использование, включая оценку и тестирование, требует предварительного письменного разрешения правообладателя.
 
-Personal, non-commercial use is free.
-
-Corporate, professional and commercial use, including evaluation and testing, requires prior written authorization from the rights holder.
-
-[Software License](LICENSE.txt) · [Russian License](LICENSE.ru.txt) · [Request Authorization](LICENSING.md)
+[Лицензия на русском](LICENSE.ru.txt) · [English license](LICENSE.txt) · [Запрос разрешения](LICENSING.md)
 
 ---
 
@@ -136,10 +98,10 @@ Corporate, professional and commercial use, including evaluation and testing, re
 
 **TraceCore — Incident Intelligence**
 
-Analyze. Diagnose. Resolve.
+Анализируй. Диагностируй. Решай.
 
-Developed by **brwh1te**
+Разработчик: **brwh1te**
 
-Copyright © 2026 brwh1te. All rights reserved.
+© 2026 brwh1te. Все права защищены.
 
 </div>
