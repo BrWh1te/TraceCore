@@ -6,7 +6,7 @@
 
 **Анализируй. Диагностируй. Решай.**
 
-[![Скачать TraceCore](https://img.shields.io/badge/СКАЧАТЬ_TRACECORE-Windows_x64-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/TraceCore/releases)
+[![Скачать TraceCore](https://img.shields.io/badge/СКАЧАТЬ_TRACECORE-v0.21.10_Alpha-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/TraceCore/releases/download/v0.21.10-alpha/TraceCore-win-x64.zip)
 
 Windows 10 / 11 · x64 · Бесплатно для личного некоммерческого использования
 
@@ -86,7 +86,7 @@ C# · .NET 8 · WPF · WebView2 · JSON · llama.cpp · Windows x64.
 
 ## Загрузка и установка
 
-Доступные сборки и инструкции к ним размещаются в разделе [Релизы](../../releases). Версия 0.21.10 Alpha подготовлена к публикации; до её выхода в разделе могут оставаться предыдущие версии.
+Доступные сборки и инструкции к ним размещаются в разделе [Релизы](../../releases). Версия 0.21.10 Alpha доступна для загрузки. Распакуйте архив в отдельную папку и запустите TraceCore.exe. Публичная загрузка дополнительного AI-пакета пока недоступна.
 
 ## Конфиденциальность и безопасность
 
